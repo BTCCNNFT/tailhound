@@ -1,0 +1,11 @@
+# Secrets — never commit (leaked keys disqualify the entry)
+.env
+# Devnet wallet (no real funds, but still never commit a keypair)
+data/devnet-wallet.json
+# Runtime lock / atomic-write temp files
+data/.tailhound.lock
+data/*.tmp.*
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc

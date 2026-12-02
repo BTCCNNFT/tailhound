@@ -1,0 +1,296 @@
+{
+  "2026-12-02T05:22:53.486671Z:OPEN:G3QnfYonqC7dB11poQozLkvPASt522CLaiuZ7modKcck": {
+    "signature": "4QFv2qcnMergVZTtPq7HawTNEvk1HDyZFipyJWtB3o42SApagcBSBWYZCiNMctjs3eFrd8rAM3RVXcjoRJQFoZpm",
+    "memo": "TailHound OPEN WARREN / SOL mint=G3QnfYonqC7dB11poQozLkvPASt522CLaiuZ7modKcck score=66.6 price_usd=0.000016198121952765082 at=2026-12-02T05:22:53.486671Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:47.792Z",
+    "explorer": "https://explorer.solana.com/tx/4QFv2qcnMergVZTtPq7HawTNEvk1HDyZFipyJWtB3o42SApagcBSBWYZCiNMctjs3eFrd8rAM3RVXcjoRJQFoZpm?cluster=devnet"
+  },
+  "2026-12-02T05:22:53.486671Z:OPEN:8g9mmNRDeknSMRWE1Z4XndUvkpp9BNhrJ9ndANXpump": {
+    "signature": "p17Yg4ExnVyqSmYg8ei3h9R7gdPSzEyLTRRS8eBizKQwnGfXNWN3TVHCLBzv9tomoWmhpaWixMunwKV99yk13vA",
+    "memo": "TailHound OPEN Warren / SOL mint=8g9mmNRDeknSMRWE1Z4XndUvkpp9BNhrJ9ndANXpump score=64.9 price_usd=0.002076327401518987 at=2026-12-02T05:22:53.486671Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:50.002Z",
+    "explorer": "https://explorer.solana.com/tx/p17Yg4ExnVyqSmYg8ei3h9R7gdPSzEyLTRRS8eBizKQwnGfXNWN3TVHCLBzv9tomoWmhpaWixMunwKV99yk13vA?cluster=devnet"
+  },
+  "2026-12-02T06:12:29.624527Z:OPEN:G1XJ4FF6RQseQ7EUV89mhttj26JiHGvzqkeVTnUN6vxv": {
+    "signature": "3vYkeiCB5PTT6d1iTffRJg1NWiTDMNEvRD2n4vXDKAtEqqsF7odi18ac9CSmMiR8y96Z9GkMeCiLHCt7KZ1MVd6t",
+    "memo": "TailHound OPEN HOLD / SOL mint=G1XJ4FF6RQseQ7EUV89mhttj26JiHGvzqkeVTnUN6vxv score=62.2 price_usd=0.0000672703698027393 at=2026-12-02T06:12:29.624527Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:52.226Z",
+    "explorer": "https://explorer.solana.com/tx/3vYkeiCB5PTT6d1iTffRJg1NWiTDMNEvRD2n4vXDKAtEqqsF7odi18ac9CSmMiR8y96Z9GkMeCiLHCt7KZ1MVd6t?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:CLOSE:G3QnfYonqC7dB11poQozLkvPASt522CLaiuZ7modKcck": {
+    "signature": "VJLWMU7HuA9TArbJKoUYm2UaJMVSBFRxtBAwcLj7YB3qK4fueygCXkgLDJoo995w951w4KVzxFqtbgRGqjjmGMV",
+    "memo": "TailHound CLOSE WARREN / SOL mint=G3QnfYonqC7dB11poQozLkvPASt522CLaiuZ7modKcck score=66.6 price_usd=1.3138732900578587e-8 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:54.429Z",
+    "explorer": "https://explorer.solana.com/tx/VJLWMU7HuA9TArbJKoUYm2UaJMVSBFRxtBAwcLj7YB3qK4fueygCXkgLDJoo995w951w4KVzxFqtbgRGqjjmGMV?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:CLOSE:8g9mmNRDeknSMRWE1Z4XndUvkpp9BNhrJ9ndANXpump": {
+    "signature": "5JKtWru7xmy99Je5JzmQ2XVDonaJppbGyMQPvC1XZ3pfwKXTcbL3AHLUtfZkjcUT2qQFKXBMkkQpPahSmkxGZc17",
+    "memo": "TailHound CLOSE Warren / SOL mint=8g9mmNRDeknSMRWE1Z4XndUvkpp9BNhrJ9ndANXpump score=64.9 price_usd=0.0000015045576273217962 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:56.634Z",
+    "explorer": "https://explorer.solana.com/tx/5JKtWru7xmy99Je5JzmQ2XVDonaJppbGyMQPvC1XZ3pfwKXTcbL3AHLUtfZkjcUT2qQFKXBMkkQpPahSmkxGZc17?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:CLOSE:G1XJ4FF6RQseQ7EUV89mhttj26JiHGvzqkeVTnUN6vxv": {
+    "signature": "2EAeuXhxqcbyfMyx57sSZkn9h6V1jawwW7VgvfYwSMFpzCJuHVQB1eHUxd5Jrm8yhAdXuhBTV24ERtSswriXVJaJ",
+    "memo": "TailHound CLOSE HOLD / SOL mint=G1XJ4FF6RQseQ7EUV89mhttj26JiHGvzqkeVTnUN6vxv score=62.2 price_usd=0.0000027340047048151766 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:41:58.837Z",
+    "explorer": "https://explorer.solana.com/tx/2EAeuXhxqcbyfMyx57sSZkn9h6V1jawwW7VgvfYwSMFpzCJuHVQB1eHUxd5Jrm8yhAdXuhBTV24ERtSswriXVJaJ?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:OPEN:8SFnkaxkJYCTJwsRKfbwjqNezb8G3GndzX74XfbnwbWV": {
+    "signature": "3yoQcv1vPcpBEs58RFDQaUibkAhyxWmzjpKVefD3R4wrSoKR9GGNXm7u3CxchpSFh3DTtEaEfZ86NNTTeKNSTCyC",
+    "memo": "TailHound OPEN GTA / SOL mint=8SFnkaxkJYCTJwsRKfbwjqNezb8G3GndzX74XfbnwbWV score=92 price_usd=0.0009070516012849286 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:01.041Z",
+    "explorer": "https://explorer.solana.com/tx/3yoQcv1vPcpBEs58RFDQaUibkAhyxWmzjpKVefD3R4wrSoKR9GGNXm7u3CxchpSFh3DTtEaEfZ86NNTTeKNSTCyC?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:OPEN:4tu8f3mc3FMtUDTTa8ouxqa3ZzUbyjeJiLRjGcuE96hX": {
+    "signature": "4GLFDJQDHTtnxT3bAqSEo7Lf6Xwn2Ver8Vmen7ja28cnKodYbp7mVDeSnkZUBjxn8u5UNFyjnsmJqGDJKBUCaX3h",
+    "memo": "TailHound OPEN SOLBRO / SOL mint=4tu8f3mc3FMtUDTTa8ouxqa3ZzUbyjeJiLRjGcuE96hX score=86.6 price_usd=0.00008315745053783984 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:03.281Z",
+    "explorer": "https://explorer.solana.com/tx/4GLFDJQDHTtnxT3bAqSEo7Lf6Xwn2Ver8Vmen7ja28cnKodYbp7mVDeSnkZUBjxn8u5UNFyjnsmJqGDJKBUCaX3h?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:OPEN:BjZXL1fpxr8DdjC3B1gtVK4hs5Acp3Lcp4fnS2Z6sSAN": {
+    "signature": "4KnZQfJWF2xBpgYCPFVKZ8wBmLL7485uyaW2SGWBF5gQXCoiuimQxofwkhJHEa1KSX9sfH126QGRUVTSG2qpdfBW",
+    "memo": "TailHound OPEN Buffett / SOL mint=BjZXL1fpxr8DdjC3B1gtVK4hs5Acp3Lcp4fnS2Z6sSAN score=66.4 price_usd=0.000016741660461619017 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:05.475Z",
+    "explorer": "https://explorer.solana.com/tx/4KnZQfJWF2xBpgYCPFVKZ8wBmLL7485uyaW2SGWBF5gQXCoiuimQxofwkhJHEa1KSX9sfH126QGRUVTSG2qpdfBW?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:OPEN:12XK8zzV5xAx1NXrTKaArLF7FtBpT6nErUhMEKBUsWR7": {
+    "signature": "4RHpP3x1F62K9hAtssHexyyfgZ5Ti4FieSAqJBScfa7m4qxamarm6DU5XsB6XmiLuzQjhVJ6hgnsfVQEK7oBsPhv",
+    "memo": "TailHound OPEN 巴菲特 / SOL mint=12XK8zzV5xAx1NXrTKaArLF7FtBpT6nErUhMEKBUsWR7 score=65.4 price_usd=6.035772824696869e-7 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:07.677Z",
+    "explorer": "https://explorer.solana.com/tx/4RHpP3x1F62K9hAtssHexyyfgZ5Ti4FieSAqJBScfa7m4qxamarm6DU5XsB6XmiLuzQjhVJ6hgnsfVQEK7oBsPhv?cluster=devnet"
+  },
+  "2026-12-02T07:42:29.136498Z:OPEN:9qwbbTgJ5qrEgqbkpGpye1YL2a3U3DgpbpbkYg99TduL": {
+    "signature": "64LJrpjCtk2Ezy3dZg3LvtziDw5M5DPDgi3rR7vRBpwEprH7e5L8EFKXdicWN7bNdWX8uUeNNz1KTYsbRLVEs39C",
+    "memo": "TailHound OPEN 2027 / SOL mint=9qwbbTgJ5qrEgqbkpGpye1YL2a3U3DgpbpbkYg99TduL score=65.1 price_usd=0.000010962272953527071 at=2026-12-02T07:42:29.136498Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:09.879Z",
+    "explorer": "https://explorer.solana.com/tx/64LJrpjCtk2Ezy3dZg3LvtziDw5M5DPDgi3rR7vRBpwEprH7e5L8EFKXdicWN7bNdWX8uUeNNz1KTYsbRLVEs39C?cluster=devnet"
+  },
+  "2026-12-02T07:52:29.529656Z:CLOSE:BjZXL1fpxr8DdjC3B1gtVK4hs5Acp3Lcp4fnS2Z6sSAN": {
+    "signature": "4KLWtki2oyZpWxfibKV4ukxnjhP4mNHP86YNgxAZFSkhpN444ACKYym4jwGXfNf5DooCeDVm1uTfFRiYkfp82HkM",
+    "memo": "TailHound CLOSE Buffett / SOL mint=BjZXL1fpxr8DdjC3B1gtVK4hs5Acp3Lcp4fnS2Z6sSAN score=66.4 price_usd=0.0000440865353418321 at=2026-12-02T07:52:29.529656Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:12.123Z",
+    "explorer": "https://explorer.solana.com/tx/4KLWtki2oyZpWxfibKV4ukxnjhP4mNHP86YNgxAZFSkhpN444ACKYym4jwGXfNf5DooCeDVm1uTfFRiYkfp82HkM?cluster=devnet"
+  },
+  "2026-12-02T07:52:29.529656Z:CLOSE:9qwbbTgJ5qrEgqbkpGpye1YL2a3U3DgpbpbkYg99TduL": {
+    "signature": "2csrquBTtusjz7CrAgVBBzJedwCWYUDmX1estzsfbPozeXuK35cAVKZ7PH47SCVxbknHHppx6e4jJShptBCnBAVk",
+    "memo": "TailHound CLOSE 2027 / SOL mint=9qwbbTgJ5qrEgqbkpGpye1YL2a3U3DgpbpbkYg99TduL score=65.1 price_usd=0.000019911924476301873 at=2026-12-02T07:52:29.529656Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:14.315Z",
+    "explorer": "https://explorer.solana.com/tx/2csrquBTtusjz7CrAgVBBzJedwCWYUDmX1estzsfbPozeXuK35cAVKZ7PH47SCVxbknHHppx6e4jJShptBCnBAVk?cluster=devnet"
+  },
+  "2026-12-02T08:02:28.269358Z:CLOSE:4tu8f3mc3FMtUDTTa8ouxqa3ZzUbyjeJiLRjGcuE96hX": {
+    "signature": "k9XEpzp71EX4RUcB1b86Fsetgmasx6XyQjhNCRCYxF5fzXo8GWJiE5TfAE2dcrCL1YX3vL7JqS9tdbvx1ckUVpe",
+    "memo": "TailHound CLOSE SOLBRO / SOL mint=4tu8f3mc3FMtUDTTa8ouxqa3ZzUbyjeJiLRjGcuE96hX score=86.6 price_usd=0.00014732660823907492 at=2026-12-02T08:02:28.269358Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:16.519Z",
+    "explorer": "https://explorer.solana.com/tx/k9XEpzp71EX4RUcB1b86Fsetgmasx6XyQjhNCRCYxF5fzXo8GWJiE5TfAE2dcrCL1YX3vL7JqS9tdbvx1ckUVpe?cluster=devnet"
+  },
+  "2026-12-02T08:02:28.269358Z:OPEN:GQP8JqEPCG1YCu8tjXGT5PdzqKnqcx2Cc43ANAxDGZj": {
+    "signature": "5tMj3MKXu6AF8hkgxvRHBcpDNxuq7V42p3uKF6YQyJyPfzwLmvPSvNDSJCNcFPWweeiqiKRdJheHDmeAeaMFNudd",
+    "memo": "TailHound OPEN Buffett / SOL mint=GQP8JqEPCG1YCu8tjXGT5PdzqKnqcx2Cc43ANAxDGZj score=76.1 price_usd=0.00002259910992070616 at=2026-12-02T08:02:28.269358Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:18.723Z",
+    "explorer": "https://explorer.solana.com/tx/5tMj3MKXu6AF8hkgxvRHBcpDNxuq7V42p3uKF6YQyJyPfzwLmvPSvNDSJCNcFPWweeiqiKRdJheHDmeAeaMFNudd?cluster=devnet"
+  },
+  "2026-12-02T08:22:29.987281Z:CLOSE:8SFnkaxkJYCTJwsRKfbwjqNezb8G3GndzX74XfbnwbWV": {
+    "signature": "Vz3A9AQ4y5mhhK3NC7Wanz9gCh3RPfsA35wMEVuf7srKNmvAcoYZofjVQP34D4wJKsbegrksvoomYFVzorwVrWq",
+    "memo": "TailHound CLOSE GTA / SOL mint=8SFnkaxkJYCTJwsRKfbwjqNezb8G3GndzX74XfbnwbWV score=92 price_usd=0.0009070516012849286 at=2026-12-02T08:22:29.987281Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:20.919Z",
+    "explorer": "https://explorer.solana.com/tx/Vz3A9AQ4y5mhhK3NC7Wanz9gCh3RPfsA35wMEVuf7srKNmvAcoYZofjVQP34D4wJKsbegrksvoomYFVzorwVrWq?cluster=devnet"
+  },
+  "2026-12-02T08:22:29.987281Z:CLOSE:12XK8zzV5xAx1NXrTKaArLF7FtBpT6nErUhMEKBUsWR7": {
+    "signature": "Arrm5S1EoC3FdKSLHympyLDey5hADWZZyRp5NXoarrrrfqHBD9htMo8RLwBQwz81BfMYVheZJ3pmHwc2Syu8eWn",
+    "memo": "TailHound CLOSE 巴菲特 / SOL mint=12XK8zzV5xAx1NXrTKaArLF7FtBpT6nErUhMEKBUsWR7 score=65.4 price_usd=6.602494904966002e-7 at=2026-12-02T08:22:29.987281Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:23.155Z",
+    "explorer": "https://explorer.solana.com/tx/Arrm5S1EoC3FdKSLHympyLDey5hADWZZyRp5NXoarrrrfqHBD9htMo8RLwBQwz81BfMYVheZJ3pmHwc2Syu8eWn?cluster=devnet"
+  },
+  "2026-12-02T08:22:29.987281Z:OPEN:CLPL3GNZSBiiZ826DBGifoMHwCxpnGkEeqieKssYiPh4": {
+    "signature": "K1Kwy4Cm49ZzkaosQc28hmNGFiJ7XY2p1fihyXARH737yZyHCi6GfoycH3LvjGSsVpPRv6sZjcAjRAQ7SVM43nG",
+    "memo": "TailHound OPEN BUFFETT / SOL mint=CLPL3GNZSBiiZ826DBGifoMHwCxpnGkEeqieKssYiPh4 score=70.9 price_usd=0.00008960072979402611 at=2026-12-02T08:22:29.987281Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:25.361Z",
+    "explorer": "https://explorer.solana.com/tx/K1Kwy4Cm49ZzkaosQc28hmNGFiJ7XY2p1fihyXARH737yZyHCi6GfoycH3LvjGSsVpPRv6sZjcAjRAQ7SVM43nG?cluster=devnet"
+  },
+  "2026-12-02T08:32:28.900167Z:CLOSE:GQP8JqEPCG1YCu8tjXGT5PdzqKnqcx2Cc43ANAxDGZj": {
+    "signature": "3oFi3nCcrm3aLFHo1emNBS1FiLSEuTJFAg7yxniC4fTRbfw6xQNBcJUejbr9VKvfMPfCcPDdJB1rwc2h7MRKEfsr",
+    "memo": "TailHound CLOSE Buffett / SOL mint=GQP8JqEPCG1YCu8tjXGT5PdzqKnqcx2Cc43ANAxDGZj score=76.1 price_usd=0.000053349909949183556 at=2026-12-02T08:32:28.900167Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:27.554Z",
+    "explorer": "https://explorer.solana.com/tx/3oFi3nCcrm3aLFHo1emNBS1FiLSEuTJFAg7yxniC4fTRbfw6xQNBcJUejbr9VKvfMPfCcPDdJB1rwc2h7MRKEfsr?cluster=devnet"
+  },
+  "2026-12-02T08:32:28.900167Z:OPEN:4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x": {
+    "signature": "446ypL9j9dzMMKAEvXH63R4k36op6y22Hjf2euuo4CBBytqJZwJcGp7quJScurF1sTZKG5kNmsuhz1GPY7xAHzRc",
+    "memo": "TailHound OPEN Mon / SOL mint=4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x score=73.1 price_usd=0.00006762156463371894 at=2026-12-02T08:32:28.900167Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:29.773Z",
+    "explorer": "https://explorer.solana.com/tx/446ypL9j9dzMMKAEvXH63R4k36op6y22Hjf2euuo4CBBytqJZwJcGp7quJScurF1sTZKG5kNmsuhz1GPY7xAHzRc?cluster=devnet"
+  },
+  "2026-12-02T08:42:33.058137Z:OPEN:22FUbXhdsK3nsfagpjGUTwDG6xfXo5KVSeeKAeFyQMHH": {
+    "signature": "5QfdieWZhwBbZLiEr6ps9nCN73DrKuDtTUWzPNzk7vv7UrYpVj8Pfyb1oa7kjbkEJdTzbQb8rpNbu19FL5owYtG4",
+    "memo": "TailHound OPEN HAKIMI / SOL mint=22FUbXhdsK3nsfagpjGUTwDG6xfXo5KVSeeKAeFyQMHH score=71.6 price_usd=0.00002644804989942627 at=2026-12-02T08:42:33.058137Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:32.018Z",
+    "explorer": "https://explorer.solana.com/tx/5QfdieWZhwBbZLiEr6ps9nCN73DrKuDtTUWzPNzk7vv7UrYpVj8Pfyb1oa7kjbkEJdTzbQb8rpNbu19FL5owYtG4?cluster=devnet"
+  },
+  "2026-12-02T09:02:28.909497Z:CLOSE:4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x": {
+    "signature": "QtdfHSQPDrYUjm5eTj9ULPXokgdWw3QgbcnvzgZtmyhasBixb4GWy7Ny1mTTw2ZX8pBbjxbw8ZtKCjjid3RdP1P",
+    "memo": "TailHound CLOSE Mon / SOL mint=4JpJXwDzJFT9vonw3jBPQ5u7YNUPHnqsveq2BrziWA3x score=73.1 price_usd=0.0001410077618677654 at=2026-12-02T09:02:28.909497Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:34.216Z",
+    "explorer": "https://explorer.solana.com/tx/QtdfHSQPDrYUjm5eTj9ULPXokgdWw3QgbcnvzgZtmyhasBixb4GWy7Ny1mTTw2ZX8pBbjxbw8ZtKCjjid3RdP1P?cluster=devnet"
+  },
+  "2026-12-02T09:02:28.909497Z:OPEN:96sbqYL2oJqa3unYGMnxyg9ZHnk3j6DzZe7yHUotguCJ": {
+    "signature": "4Bqctij7vhNBXzs6odDkrjyLY2WJJpG3dTQN3r5D17r4E4s7G38tjL1Vz5YocTr1GhF9KnXrdZx2vt81CVuQvJXT",
+    "memo": "TailHound OPEN QBot / SOL mint=96sbqYL2oJqa3unYGMnxyg9ZHnk3j6DzZe7yHUotguCJ score=72 price_usd=0.00002581866292688897 at=2026-12-02T09:02:28.909497Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:36.426Z",
+    "explorer": "https://explorer.solana.com/tx/4Bqctij7vhNBXzs6odDkrjyLY2WJJpG3dTQN3r5D17r4E4s7G38tjL1Vz5YocTr1GhF9KnXrdZx2vt81CVuQvJXT?cluster=devnet"
+  },
+  "2026-12-02T09:42:29.437074Z:CLOSE:22FUbXhdsK3nsfagpjGUTwDG6xfXo5KVSeeKAeFyQMHH": {
+    "signature": "dB3sCnB3QuBbVCmq3pfYGWYk8jfVRdmVYAWFhm3b96kxrCMnkva76CYaej9PnPQMaEndtVm6hYmGvTDW7XdxSDm",
+    "memo": "TailHound CLOSE HAKIMI / SOL mint=22FUbXhdsK3nsfagpjGUTwDG6xfXo5KVSeeKAeFyQMHH score=71.6 price_usd=0.00002644804989942627 at=2026-12-02T09:42:29.437074Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:38.625Z",
+    "explorer": "https://explorer.solana.com/tx/dB3sCnB3QuBbVCmq3pfYGWYk8jfVRdmVYAWFhm3b96kxrCMnkva76CYaej9PnPQMaEndtVm6hYmGvTDW7XdxSDm?cluster=devnet"
+  },
+  "2026-12-02T09:42:29.437074Z:CLOSE:96sbqYL2oJqa3unYGMnxyg9ZHnk3j6DzZe7yHUotguCJ": {
+    "signature": "3b4gw115a4ezBzb7Udsj6MJv6kd8UG1EhNcyiZB4pTHNK1uN9DRvTjuvTcZhQ4BbMcxExFswBKReJjFBao4RhQd4",
+    "memo": "TailHound CLOSE QBot / SOL mint=96sbqYL2oJqa3unYGMnxyg9ZHnk3j6DzZe7yHUotguCJ score=72 price_usd=0.00002581866292688897 at=2026-12-02T09:42:29.437074Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:40.819Z",
+    "explorer": "https://explorer.solana.com/tx/3b4gw115a4ezBzb7Udsj6MJv6kd8UG1EhNcyiZB4pTHNK1uN9DRvTjuvTcZhQ4BbMcxExFswBKReJjFBao4RhQd4?cluster=devnet"
+  },
+  "2026-12-02T09:42:29.437074Z:OPEN:CdVQsmaPhncCn7C8BX7t84AANdMcwFfvVYhL7qy8248Y": {
+    "signature": "3j4q5GWb2zoyZyLt5ixNiY8Ax3u2HQ1NBoZKcR1zQNfxDkFzMCJug1FCkJwvxa8kCfSpQTiFvjkzaYescNbMuAVG",
+    "memo": "TailHound OPEN 巴菲特 / SOL mint=CdVQsmaPhncCn7C8BX7t84AANdMcwFfvVYhL7qy8248Y score=85.5 price_usd=0.00003555600326622047 at=2026-12-02T09:42:29.437074Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:43.013Z",
+    "explorer": "https://explorer.solana.com/tx/3j4q5GWb2zoyZyLt5ixNiY8Ax3u2HQ1NBoZKcR1zQNfxDkFzMCJug1FCkJwvxa8kCfSpQTiFvjkzaYescNbMuAVG?cluster=devnet"
+  },
+  "2026-12-02T09:52:28.807632Z:OPEN:3LewsgW9MH14YhHF8BQuyVMU41tr1qUaKFk1J3MTT8n4": {
+    "signature": "2v6Vns3d1jH32sCDECc6xKM92XkKR9o1sA6P6bP2LjTmuPxwkaEcfxbCuM6z1M8mERSZsdBpKY8Md4xju2d2Vfed",
+    "memo": "TailHound OPEN SOLBRO / SOL mint=3LewsgW9MH14YhHF8BQuyVMU41tr1qUaKFk1J3MTT8n4 score=72 price_usd=0.00007014922271871165 at=2026-12-02T09:52:28.807632Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:45.213Z",
+    "explorer": "https://explorer.solana.com/tx/2v6Vns3d1jH32sCDECc6xKM92XkKR9o1sA6P6bP2LjTmuPxwkaEcfxbCuM6z1M8mERSZsdBpKY8Md4xju2d2Vfed?cluster=devnet"
+  },
+  "2026-12-02T10:22:29.350379Z:CLOSE:CLPL3GNZSBiiZ826DBGifoMHwCxpnGkEeqieKssYiPh4": {
+    "signature": "MRBcCjAw4tHotA7TBwRk3uUg8Kfc9oiNYGeDtX6ykhPJT1UTi1f46ttzK4adEBHaqTiePGZkvPbrsfEfGKnYdBF",
+    "memo": "TailHound CLOSE BUFFETT / SOL mint=CLPL3GNZSBiiZ826DBGifoMHwCxpnGkEeqieKssYiPh4 score=70.9 price_usd=0.00011852395065912387 at=2026-12-02T10:22:29.350379Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:47.409Z",
+    "explorer": "https://explorer.solana.com/tx/MRBcCjAw4tHotA7TBwRk3uUg8Kfc9oiNYGeDtX6ykhPJT1UTi1f46ttzK4adEBHaqTiePGZkvPbrsfEfGKnYdBF?cluster=devnet"
+  },
+  "2026-12-02T10:22:29.350379Z:OPEN:4D16YnGc3xaUU2xuSnnobgnTw3HyvcWMh44CbcWegNom": {
+    "signature": "5Sa8Zu55J8uguaet8JFthCL8f9bmvUHYGr8G9GmsL1c1TXtP68nX12cbH2LkCK4hZfuQxDQfsyrb2E6Rytx18r9X",
+    "memo": "TailHound OPEN 巴菲特 / SOL mint=4D16YnGc3xaUU2xuSnnobgnTw3HyvcWMh44CbcWegNom score=83.9 price_usd=0.000029962301240029705 at=2026-12-02T10:22:29.350379Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:49.612Z",
+    "explorer": "https://explorer.solana.com/tx/5Sa8Zu55J8uguaet8JFthCL8f9bmvUHYGr8G9GmsL1c1TXtP68nX12cbH2LkCK4hZfuQxDQfsyrb2E6Rytx18r9X?cluster=devnet"
+  },
+  "2026-12-02T10:32:28.020615Z:CLOSE:4D16YnGc3xaUU2xuSnnobgnTw3HyvcWMh44CbcWegNom": {
+    "signature": "47eLEyWFu1hsXiRecjRQQj2PQEhETSDA9ri9VmK6EF3cXKCTgTqUbvndDBWKD5dsvgYwk2LfXJ4TwMKUSXuzuetJ",
+    "memo": "TailHound CLOSE 巴菲特 / SOL mint=4D16YnGc3xaUU2xuSnnobgnTw3HyvcWMh44CbcWegNom score=83.9 price_usd=1.0043782833821795e-8 at=2026-12-02T10:32:28.020615Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:51.807Z",
+    "explorer": "https://explorer.solana.com/tx/47eLEyWFu1hsXiRecjRQQj2PQEhETSDA9ri9VmK6EF3cXKCTgTqUbvndDBWKD5dsvgYwk2LfXJ4TwMKUSXuzuetJ?cluster=devnet"
+  },
+  "2026-12-02T10:32:28.020615Z:OPEN:BvtSU3qn8SGDbNF2Wtiz2PAwWZWrHWCRJTmcTMD7BYaC": {
+    "signature": "51LTYgjQ37SuUam6g8u3TwSn1xL9nNrVocgmLkWmkB8a2Ym3Tccd1YQcS6aHqFXYN8HckNUth5VU4PH1EaxNUHPZ",
+    "memo": "TailHound OPEN EPEPE / SOL mint=BvtSU3qn8SGDbNF2Wtiz2PAwWZWrHWCRJTmcTMD7BYaC score=70.9 price_usd=0.00002869903125353314 at=2026-12-02T10:32:28.020615Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:54.007Z",
+    "explorer": "https://explorer.solana.com/tx/51LTYgjQ37SuUam6g8u3TwSn1xL9nNrVocgmLkWmkB8a2Ym3Tccd1YQcS6aHqFXYN8HckNUth5VU4PH1EaxNUHPZ?cluster=devnet"
+  },
+  "2026-12-02T10:42:30.131690Z:CLOSE:CdVQsmaPhncCn7C8BX7t84AANdMcwFfvVYhL7qy8248Y": {
+    "signature": "3cvCnHRw5JMP6HYiaToUd4sPVFUj7oGfNyjmtr59teYqLkttE3QNZFbs2PaERcJg6J9zYbq88KNDdytSo6yxRbSk",
+    "memo": "TailHound CLOSE 巴菲特 / SOL mint=CdVQsmaPhncCn7C8BX7t84AANdMcwFfvVYhL7qy8248Y score=85.5 price_usd=0.00004494130325430662 at=2026-12-02T10:42:30.131690Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:56.202Z",
+    "explorer": "https://explorer.solana.com/tx/3cvCnHRw5JMP6HYiaToUd4sPVFUj7oGfNyjmtr59teYqLkttE3QNZFbs2PaERcJg6J9zYbq88KNDdytSo6yxRbSk?cluster=devnet"
+  },
+  "2026-12-02T10:42:30.131690Z:OPEN:pzxcCBZg9WjTXxGxqB8m7jrWTt6NaidAfxZTxycTozf": {
+    "signature": "65kUPgQ6ZJAAB2FdDxjwbJgiqTzK5tascuQHti5USoHfzU5uDePhbaTxyYXc1gDnr6LJ4Ni1GFkYTYmdbMyW1Q9o",
+    "memo": "TailHound OPEN BUFFETT / SOL mint=pzxcCBZg9WjTXxGxqB8m7jrWTt6NaidAfxZTxycTozf score=70.4 price_usd=0.000028991357749395985 at=2026-12-02T10:42:30.131690Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:42:58.401Z",
+    "explorer": "https://explorer.solana.com/tx/65kUPgQ6ZJAAB2FdDxjwbJgiqTzK5tascuQHti5USoHfzU5uDePhbaTxyYXc1gDnr6LJ4Ni1GFkYTYmdbMyW1Q9o?cluster=devnet"
+  },
+  "2026-12-02T10:52:29.471777Z:CLOSE:BvtSU3qn8SGDbNF2Wtiz2PAwWZWrHWCRJTmcTMD7BYaC": {
+    "signature": "3HNWSiRc7QCMdCZbDt383dfWg9i1iWE2faz9LMB2m1YdkcvXpYGk2DYp18ksuhHpjVMv5T5GwB9ThTcnBu1cx1UW",
+    "memo": "TailHound CLOSE EPEPE / SOL mint=BvtSU3qn8SGDbNF2Wtiz2PAwWZWrHWCRJTmcTMD7BYaC score=70.9 price_usd=0.00002869903125353314 at=2026-12-02T10:52:29.471777Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:00.593Z",
+    "explorer": "https://explorer.solana.com/tx/3HNWSiRc7QCMdCZbDt383dfWg9i1iWE2faz9LMB2m1YdkcvXpYGk2DYp18ksuhHpjVMv5T5GwB9ThTcnBu1cx1UW?cluster=devnet"
+  },
+  "2026-12-02T10:52:29.471777Z:OPEN:A7crHLGZG8rE64HjWKSMF7Re1xRdjQkLQ6xLDAymbQYk": {
+    "signature": "wzvh69Aj8atMuR2g36Mwjwmo7kASRJ133pPjyJg8z8aPbnUdp3RZZXRQUUyYSMsCLCkPW8n1WeD8pqpjemiFN83",
+    "memo": "TailHound OPEN JENSEN / SOL mint=A7crHLGZG8rE64HjWKSMF7Re1xRdjQkLQ6xLDAymbQYk score=87.2 price_usd=0.0000333756929557664 at=2026-12-02T10:52:29.471777Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:02.785Z",
+    "explorer": "https://explorer.solana.com/tx/wzvh69Aj8atMuR2g36Mwjwmo7kASRJ133pPjyJg8z8aPbnUdp3RZZXRQUUyYSMsCLCkPW8n1WeD8pqpjemiFN83?cluster=devnet"
+  },
+  "2026-12-02T11:02:28.214873Z:CLOSE:3LewsgW9MH14YhHF8BQuyVMU41tr1qUaKFk1J3MTT8n4": {
+    "signature": "3sX8rcVSG8acZCzJa4EMzhMfwFnSoPa5eYmb3bbrp36sbCeyeMiVbPEwuiivZ1d21373FX3zdjtWXqv5PTJkf5HU",
+    "memo": "TailHound CLOSE SOLBRO / SOL mint=3LewsgW9MH14YhHF8BQuyVMU41tr1qUaKFk1J3MTT8n4 score=72 price_usd=0.00012822711093259302 at=2026-12-02T11:02:28.214873Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:04.981Z",
+    "explorer": "https://explorer.solana.com/tx/3sX8rcVSG8acZCzJa4EMzhMfwFnSoPa5eYmb3bbrp36sbCeyeMiVbPEwuiivZ1d21373FX3zdjtWXqv5PTJkf5HU?cluster=devnet"
+  },
+  "2026-12-02T11:02:28.214873Z:OPEN:HZiVwMGTf9m35SGhG4BuzdchM45TFmZoZ1z2tZeM7QXR": {
+    "signature": "5URrhSUti1vXBCoqDt8PH9rKq58zLmDQiDMv9MBEgdUub4qU2sh3aWNfnskfeRSmxeJap6oZhk2mhEjTo5idVpd1",
+    "memo": "TailHound OPEN GANG / SOL mint=HZiVwMGTf9m35SGhG4BuzdchM45TFmZoZ1z2tZeM7QXR score=76.3 price_usd=0.00002092556501671421 at=2026-12-02T11:02:28.214873Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:07.177Z",
+    "explorer": "https://explorer.solana.com/tx/5URrhSUti1vXBCoqDt8PH9rKq58zLmDQiDMv9MBEgdUub4qU2sh3aWNfnskfeRSmxeJap6oZhk2mhEjTo5idVpd1?cluster=devnet"
+  },
+  "2026-12-02T11:22:33.674694Z:CLOSE:A7crHLGZG8rE64HjWKSMF7Re1xRdjQkLQ6xLDAymbQYk": {
+    "signature": "5YvczvLYkEUiKhwSYLVgrzXw9qpFicNpom53ts5d9dPtGE7ndtZciYzC217bGYQb9z7TaAmjxZ8CU5besnr4eu9N",
+    "memo": "TailHound CLOSE JENSEN / SOL mint=A7crHLGZG8rE64HjWKSMF7Re1xRdjQkLQ6xLDAymbQYk score=87.2 price_usd=0.00006989700650982756 at=2026-12-02T11:22:33.674694Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:09.376Z",
+    "explorer": "https://explorer.solana.com/tx/5YvczvLYkEUiKhwSYLVgrzXw9qpFicNpom53ts5d9dPtGE7ndtZciYzC217bGYQb9z7TaAmjxZ8CU5besnr4eu9N?cluster=devnet"
+  },
+  "2026-12-02T11:22:33.674694Z:CLOSE:HZiVwMGTf9m35SGhG4BuzdchM45TFmZoZ1z2tZeM7QXR": {
+    "signature": "54miyp5nJQTdw51jQ7LbTmWQjvgWyQ9QgkUArKQiekj3UrY4tVkkAon8hieaiNMkn8PbmMYyfXZp4g2QExBRp5zw",
+    "memo": "TailHound CLOSE GANG / SOL mint=HZiVwMGTf9m35SGhG4BuzdchM45TFmZoZ1z2tZeM7QXR score=76.3 price_usd=1.6875262485771597e-8 at=2026-12-02T11:22:33.674694Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:11.573Z",
+    "explorer": "https://explorer.solana.com/tx/54miyp5nJQTdw51jQ7LbTmWQjvgWyQ9QgkUArKQiekj3UrY4tVkkAon8hieaiNMkn8PbmMYyfXZp4g2QExBRp5zw?cluster=devnet"
+  },
+  "2026-12-02T11:43:17.407180Z:CLOSE:pzxcCBZg9WjTXxGxqB8m7jrWTt6NaidAfxZTxycTozf": {
+    "signature": "4rqZ8kMLZoCiANMFgA3vRzwgEjJt4gHzSN7YTLz4ftA6ra6sijX2E4iQYgX3BN1h1pU1vrjbMXULPM7zefESGqnN",
+    "memo": "TailHound CLOSE BUFFETT / SOL mint=pzxcCBZg9WjTXxGxqB8m7jrWTt6NaidAfxZTxycTozf score=70.4 price_usd=0.00003103864253374114 at=2026-12-02T11:43:17.407180Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:13.771Z",
+    "explorer": "https://explorer.solana.com/tx/4rqZ8kMLZoCiANMFgA3vRzwgEjJt4gHzSN7YTLz4ftA6ra6sijX2E4iQYgX3BN1h1pU1vrjbMXULPM7zefESGqnN?cluster=devnet"
+  },
+  "2026-12-02T11:43:17.407180Z:OPEN:8Gd8XeichRfQWriVjoWwFGNZFKYTDQetTZjwkukBfWxb": {
+    "signature": "CZrHqTWCLYfFJ5QfaB4ycgop14MtUQk9dv8Y4UBqD4rhNBYTQP4uDKj7YVW2sjKEAxE8mhrk8kaJX8JtQBSrQAA",
+    "memo": "TailHound OPEN MI / SOL mint=8Gd8XeichRfQWriVjoWwFGNZFKYTDQetTZjwkukBfWxb score=71.8 price_usd=0.00007442454576289137 at=2026-12-02T11:43:17.407180Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:15.969Z",
+    "explorer": "https://explorer.solana.com/tx/CZrHqTWCLYfFJ5QfaB4ycgop14MtUQk9dv8Y4UBqD4rhNBYTQP4uDKj7YVW2sjKEAxE8mhrk8kaJX8JtQBSrQAA?cluster=devnet"
+  },
+  "2026-12-02T11:52:28.763553Z:OPEN:Bb3gbJ4chAT4CLZ9tPuy873CwbShF9AFGx16rHx9dBx8": {
+    "signature": "mdUzq63NVmbeuFS4R6Ai3fFSKxRSJmj2AM5VG2aWJjXbFdLvPef4A1dtXpaWrGLzs9SiZnNs5tMDHShR1cLpdjD",
+    "memo": "TailHound OPEN 7PAY / SOL mint=Bb3gbJ4chAT4CLZ9tPuy873CwbShF9AFGx16rHx9dBx8 score=78.7 price_usd=0.0000193502701844628 at=2026-12-02T11:52:28.763553Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:18.225Z",
+    "explorer": "https://explorer.solana.com/tx/mdUzq63NVmbeuFS4R6Ai3fFSKxRSJmj2AM5VG2aWJjXbFdLvPef4A1dtXpaWrGLzs9SiZnNs5tMDHShR1cLpdjD?cluster=devnet"
+  },
+  "2026-12-02T12:02:36.565900Z:CLOSE:Bb3gbJ4chAT4CLZ9tPuy873CwbShF9AFGx16rHx9dBx8": {
+    "signature": "2fDxkKR1zZ2scGWLWqreHrEEk3G3F98cEx69Cq6mmBPyf4XuZPj87poBP6ataQFgMzLS74KhCrNPEHsUsnQNJFww",
+    "memo": "TailHound CLOSE 7PAY / SOL mint=Bb3gbJ4chAT4CLZ9tPuy873CwbShF9AFGx16rHx9dBx8 score=78.7 price_usd=0.000846794086119118 at=2026-12-02T12:02:36.565900Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:20.429Z",
+    "explorer": "https://explorer.solana.com/tx/2fDxkKR1zZ2scGWLWqreHrEEk3G3F98cEx69Cq6mmBPyf4XuZPj87poBP6ataQFgMzLS74KhCrNPEHsUsnQNJFww?cluster=devnet"
+  },
+  "2026-12-02T12:02:36.565900Z:OPEN:3uUabsBFs1aZsU3BtJpBJfxczuvPf1HgqoK13KcQAoRo": {
+    "signature": "2Qrdqp7vQU8opwXZMu1CNPfSH3sNE4pR2SeaCNBgEaSgNgVGNa3mVJZF9fxZb1xYMeWiitF6RAHdoZZQCCbBeYto",
+    "memo": "TailHound OPEN Hanukat / SOL mint=3uUabsBFs1aZsU3BtJpBJfxczuvPf1HgqoK13KcQAoRo score=74.4 price_usd=0.00002700125150389241 at=2026-12-02T12:02:36.565900Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:22.686Z",
+    "explorer": "https://explorer.solana.com/tx/2Qrdqp7vQU8opwXZMu1CNPfSH3sNE4pR2SeaCNBgEaSgNgVGNa3mVJZF9fxZb1xYMeWiitF6RAHdoZZQCCbBeYto?cluster=devnet"
+  },
+  "2026-12-02T12:42:30.341482Z:OPEN:BkE1XGURKCHERK8nLwiQscHp4uKDwpc5C4xyTdw5xHpE": {
+    "signature": "2MWdGCjMCPsWCoe4y6zy7VdqkqZuEs3DaEGJxmu4EFG7RwSGbDmNugWUsT48KhXjoRZnZQ4TZxj5KHHSvCb25zpf",
+    "memo": "TailHound OPEN bean / SOL mint=BkE1XGURKCHERK8nLwiQscHp4uKDwpc5C4xyTdw5xHpE score=73 price_usd=0.000026463786835717316 at=2026-12-02T12:42:30.341482Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:24.939Z",
+    "explorer": "https://explorer.solana.com/tx/2MWdGCjMCPsWCoe4y6zy7VdqkqZuEs3DaEGJxmu4EFG7RwSGbDmNugWUsT48KhXjoRZnZQ4TZxj5KHHSvCb25zpf?cluster=devnet"
+  },
+  "2026-12-02T13:02:30.926652Z:CLOSE:3uUabsBFs1aZsU3BtJpBJfxczuvPf1HgqoK13KcQAoRo": {
+    "signature": "2N1nbM1YLXUcigePvS6R4uTiX6mRpa9NV5w4sziS1jenajat3CwPrb8sqj3e6LRhjpY5NPpsP9mP37zNXxzvFZtK",
+    "memo": "TailHound CLOSE Hanukat / SOL mint=3uUabsBFs1aZsU3BtJpBJfxczuvPf1HgqoK13KcQAoRo score=74.4 price_usd=0.00003104749330539703 at=2026-12-02T13:02:30.926652Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:27.132Z",
+    "explorer": "https://explorer.solana.com/tx/2N1nbM1YLXUcigePvS6R4uTiX6mRpa9NV5w4sziS1jenajat3CwPrb8sqj3e6LRhjpY5NPpsP9mP37zNXxzvFZtK?cluster=devnet"
+  },
+  "2026-12-02T13:02:30.926652Z:OPEN:G8UwcRU4tHDvzFyhrLJEZ63hAWtcujuQ1WMTCUCoasGe": {
+    "signature": "FBj5Btfj9FJuuVwDBjgAkdtbj69zCWGjwbVXTjp9tzC7zh5MgNqiY2J4Q5YcSYbRAdPAiuMGBPofGUk6oD2rdHa",
+    "memo": "TailHound OPEN Buffett / SOL mint=G8UwcRU4tHDvzFyhrLJEZ63hAWtcujuQ1WMTCUCoasGe score=82.9 price_usd=0.00002893679926902243 at=2026-12-02T13:02:30.926652Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:29.328Z",
+    "explorer": "https://explorer.solana.com/tx/FBj5Btfj9FJuuVwDBjgAkdtbj69zCWGjwbVXTjp9tzC7zh5MgNqiY2J4Q5YcSYbRAdPAiuMGBPofGUk6oD2rdHa?cluster=devnet"
+  },
+  "2026-12-02T13:22:29.279319Z:CLOSE:8Gd8XeichRfQWriVjoWwFGNZFKYTDQetTZjwkukBfWxb": {
+    "signature": "MmpWcqUzZAitWTCvzv69cZkfUiZ7kcsGhaCY5hPfs4p5KKtbK4LrWsnn9jK55kppn54LsQww9X6PNwopBhmB5Ez",
+    "memo": "TailHound CLOSE MI / SOL mint=8Gd8XeichRfQWriVjoWwFGNZFKYTDQetTZjwkukBfWxb score=71.8 price_usd=0.00008539072847771859 at=2026-12-02T13:22:29.279319Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:31.524Z",
+    "explorer": "https://explorer.solana.com/tx/MmpWcqUzZAitWTCvzv69cZkfUiZ7kcsGhaCY5hPfs4p5KKtbK4LrWsnn9jK55kppn54LsQww9X6PNwopBhmB5Ez?cluster=devnet"
+  },
+  "2026-12-02T13:22:29.279319Z:OPEN:B6Ur4dGGT53ozckFFQRHgZpv4MXxX6kcXY3viQv1x7GL": {
+    "signature": "5vABs15f6QQQLfLhpVYTYHBfGcvGwz4ocSLDeF3Qm72PFYr9H2mMnsDFGJT2w1FY2x1mU5MKd9GGVXScfSJKBxSJ",
+    "memo": "TailHound OPEN 巴菲特 / SOL mint=B6Ur4dGGT53ozckFFQRHgZpv4MXxX6kcXY3viQv1x7GL score=86.2 price_usd=0.000026772323081213503 at=2026-12-02T13:22:29.279319Z paper-trade Data by CoinGecko API",
+    "logged_at": "2026-12-02T13:43:33.722Z",
+    "explorer": "https://explorer.solana.com/tx/5vABs15f6QQQLfLhpVYTYHBfGcvGwz4ocSLDeF3Qm72PFYr9H2mMnsDFGJT2w1FY2x1mU5MKd9GGVXScfSJKBxSJ?cluster=devnet"
+  }
+}

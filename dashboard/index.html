@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailHound — autonomous Solana long-tail scout</title>
+<style>
+  :root { --bg:#0b0e13; --card:#141a22; --line:#232c38; --text:#e8edf3; --muted:#93a1b3;
+          --accent:#14f195; --warn:#ffb454; --bad:#ff6b6b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:15px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 34px 0 12px; }
+  .sub { color: var(--muted); margin: 0 0 6px; }
+  .attribution { color: var(--muted); font-size: 13px; }
+  .attribution b { color: var(--text); }
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin-top:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .card .label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  .card .value { font-size:24px; font-weight:700; margin-top:4px; }
+  table { width:100%; border-collapse:collapse; background:var(--card);
+          border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); font-size:14px; }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+  tr:last-child td { border-bottom:none; }
+  .score { font-weight:700; color:var(--accent); }
+  .pass { color:var(--accent); } .fail { color:var(--warn); }
+  .muted { color:var(--muted); font-size:13px; }
+  .mono { font-family: ui-monospace, Menlo, monospace; font-size:12px; word-break:break-all; }
+  .disclaimer { margin-top:36px; padding:14px 16px; border:1px solid var(--line);
+                border-radius:12px; color:var(--muted); font-size:13px; background:var(--card); }
+</style>
+</head>
+<body>
+<main>
+  <h1>🐕 TailHound</h1>
+  <p class="sub">An autonomous agent that hunts newly minted Solana tokens, scores them on live
+  on-chain data, and paper-trades the best on a public, verifiable track record.</p>
+  <p class="attribution"><b>Data by CoinGecko API</b> · Updated <span id="updated">…</span></p>
+
+  <div class="cards" id="summary"></div>
+
+  <h2>Open paper positions</h2>
+  <div id="positions"><p class="muted">Loading…</p></div>
+
+  <h2>Top candidates this cycle</h2>
+  <div id="candidates"><p class="muted">Loading…</p></div>
+
+  <h2>On-chain decision log (Solana devnet)</h2>
+  <div id="onchain"><p class="muted">Loading…</p></div>
+
+  <div class="disclaimer">
+    <b>Paper trading only.</b> No real funds are traded; the portfolio is a scorecard for the
+    agent's decisions, marked to live CoinGecko prices. New-token hunting is extremely
+    high-risk — most newly minted tokens go to zero. Nothing here is financial advice or a
+    profit promise. Every score shows its inputs; every decision is in the public log.
+    <br><br>Data by CoinGecko API.
+  </div>
+</main>
+<script>
+const fmt$ = n => "$" + Number(n).toLocaleString(undefined, {maximumFractionDigits: 2});
+const fmtPrice = p => p < 0.01 ? "$" + Number(p).toExponential(3) : fmt$(p);
+async function load() {
+  const s = await (await fetch("../data/state.json")).json();
+  document.getElementById("updated").textContent = new Date(s.updated_at).toLocaleString();
+  const p = s.portfolio;
+  document.getElementById("summary").innerHTML = [
+    ["Portfolio value", fmt$(p.total_value_usd)],
+    ["Paper PnL", (p.total_pnl_usd >= 0 ? "+" : "−") + fmt$(Math.abs(p.total_pnl_usd))],
+    ["Open positions", p.open_positions],
+    ["Pools scanned / cycle", s.pools_scanned + " · " + s.gate_passed + " passed gates"],
+    ["Watchlist", s.watchlist_size + " pools tracked"],
+  ].map(([l, v]) => `<div class="card"><div class="label">${l}</div><div class="value">${v}</div></div>`).join("");
+
+  document.getElementById("positions").innerHTML = s.open_positions.length
+    ? `<table><tr><th>Token</th><th>Entry</th><th>Now</th><th>Size</th><th>Score</th></tr>` +
+      s.open_positions.map(pos => `<tr>
+        <td>${pos.name}<div class="mono muted">${pos.mint}</div></td>
+        <td>${fmtPrice(pos.entry_price)}</td><td>${fmtPrice(pos.last_price)}</td>
+        <td>${fmt$(pos.size_usd)}</td><td class="score">${pos.last_score ?? pos.entry_score}</td></tr>`).join("") + "</table>"
+    : `<p class="muted">No open positions. The agent is picky by design.</p>`;
+
+  document.getElementById("candidates").innerHTML =
+    `<table><tr><th>Pool</th><th>Score</th><th>Gates</th><th>Reserve</th><th>Buy ratio (1h)</th><th>Traders (1h)</th><th>Age</th></tr>` +
+    s.top_candidates.map(c => `<tr>
+      <td>${c.name}<div class="mono muted">${c.pool}</div></td>
+      <td class="score">${c.score}</td>
+      <td class="${c.gate_pass ? "pass" : "fail"}">${c.gate_pass ? "passed" : c.gate_reasons.join("; ")}</td>
+      <td>${fmt$(c.inputs.reserve_usd)}</td>
+      <td>${c.inputs.buy_ratio_h1}</td>
+      <td>${c.inputs.traders_h1}</td>
+      <td>${c.inputs.age_min} min</td></tr>`).join("") + "</table>";
+}
+async function loadOnchain() {
+  const log = await (await fetch("../data/onchain-log.json")).json();
+  const rows = Object.values(log).slice(-15).reverse();
+  document.getElementById("onchain").innerHTML =
+    `<p class="muted">${Object.keys(log).length} decisions attested as memo transactions from the agent's devnet wallet. Latest 15:</p>` +
+    `<table><tr><th>Decision</th><th>Explorer</th></tr>` +
+    rows.map(r => `<tr><td class="mono">${r.memo}</td>
+      <td><a href="${r.explorer}" target="_blank" rel="noopener">tx</a></td></tr>`).join("") + "</table>";
+}
+loadOnchain().catch(e => {
+  document.getElementById("onchain").innerHTML =
+    `<p class="muted">No on-chain log yet — run solana-logger/log-decisions.js.</p>`; });
+load().catch(e => { document.getElementById("positions").innerHTML =
+  `<p class="muted">Could not load data/state.json — run the agent first (agent/run_scan.py).</p>`; });
+</script>
+</body>
+</html>
