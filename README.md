@@ -68,11 +68,13 @@ DESIGN.md       concepts considered and why this one
 https://tailhound.pages.dev/dashboard/ — portfolio, open positions, top
 candidates with gate reasons, and the on-chain decision log. Data by CoinGecko API.
 
-## Status (2026-12-02, virtual money)
+## Status (2026-12-03, virtual money)
 
 - Paper portfolio started at $1,000 virtual; latest marked value
-  $3,407.31 (PnL $+2,407.31), 24 closed
-  trades, win rate 62.5%, 2 open positions.
+  $3,621.72 (PnL $+2,621.72), 50 closed
+  trades, win rate 68.0%, 1 open position. One bad-tick exit
+  (a $6.92 print vs a $0.00002 entry) was voided and refunded rather than
+  booked; a >20x bad-tick guard now rejects such marks.
   This is a scorecard, not real money and not a profit promise; early results
   include both near-total losses on rug pulls and outsized paper gains, and
   the gates were tightened mid-run after the first losses (see `agent/config.py`).

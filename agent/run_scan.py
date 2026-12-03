@@ -147,6 +147,13 @@ def run_cycle(cg, pf):
                 mint = base_mint(d)
                 price = float(d["attributes"].get("base_token_price_usd") or 0)
                 score, _, _, _, _ = score_pool(d)
+                pos = pf.positions.get(mint)
+                # Bad-tick guard: a >20x jump vs entry in one mark is treated
+                # as a data glitch (observed 2026-12-03: $6.92 vs $0.00002),
+                # not a real exit price. Keep the last sane mark.
+                if pos and pos["entry_price"] and price / pos["entry_price"] > 20:
+                    print(f"  note: rejecting bad tick for {pos['name']}: {price}")
+                    continue
                 pf.mark(mint, price, score)
         except Exception as e:
             marks_stale = True
@@ -154,7 +161,7 @@ def run_cycle(cg, pf):
     for mint in list(pf.positions.keys()):
         pos = pf.positions[mint]
         s = by_mint.get(mint)
-        if s:
+        if s and not (pos["entry_price"] and s["price_usd"] / pos["entry_price"] > 20):
             pf.mark(mint, s["price_usd"], s["score"])
         pos = pf.positions[mint]
         pnl_pct = 100 * (pos["last_price"] / pos["entry_price"] - 1) if pos["entry_price"] else 0
